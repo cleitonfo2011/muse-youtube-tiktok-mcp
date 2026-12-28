@@ -1,0 +1,340 @@
+{
+  "generated_at": "2026-12-28T20:07:10.897104+00:00",
+  "scope": "Public metadata and root manifests only. No dependency installation, execution or security certification.",
+  "repositories": [
+    {
+      "name": "reanimate",
+      "requested_repository": "NiazMorshed2007/reanimate",
+      "repository": "NiazMorshed2007/reanimate",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    {
+      "name": "motion-design-skill",
+      "requested_repository": "LottieFiles/motion-design-skill",
+      "repository": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    {
+      "name": "mg-styles-15",
+      "requested_repository": "Vincentwei1021/mg-styles-15",
+      "repository": "Vincentwei1021/mg-styles-15",
+      "url": "https://github.com/Vincentwei1021/mg-styles-15",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "e57d80ae94a0d0e3ab426d8393bb08c66e6d33d6",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "package.json",
+        "requirements.txt"
+      ]
+    },
+    {
+      "name": "huashu-art-motion",
+      "requested_repository": "alchaincyf/huashu-art-motion",
+      "repository": "alchaincyf/huashu-art-motion",
+      "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "c55891be984aed48fa687809f2e3859382e2cf8d",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "anidoodle",
+      "requested_repository": "alexgreensh/anidoodle",
+      "repository": "alexgreensh/anidoodle",
+      "url": "https://github.com/alexgreensh/anidoodle",
+      "license": "Apache-2.0",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "4c782c89199ed27ab6394b9b1a744eb61e9fc159",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "Manim",
+      "requested_repository": "ManimCommunity/manim",
+      "repository": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "90884b4ebbd830b3906d89531f63875064998a79",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "name": "blender-skills",
+      "requested_repository": "EL4CTEO/blender-skills",
+      "repository": "EL4CTEO/blender-skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "package.json"
+      ]
+    },
+    {
+      "name": "three.quarks",
+      "requested_repository": "Alchemist0823/three.quarks",
+      "repository": "Alchemist0823/three.quarks",
+      "url": "https://github.com/Alchemist0823/three.quarks",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "master",
+      "commit": "9d0445c5949c7da570f412ad7007efecd0357886",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "package.json"
+      ]
+    },
+    {
+      "name": "react-postprocessing",
+      "requested_repository": "pmndrs/react-postprocessing",
+      "repository": "pmndrs/react-postprocessing",
+      "url": "https://github.com/pmndrs/react-postprocessing",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "master",
+      "commit": "a895c545547576ec435a92f0e764d109481d790b",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "package.json"
+      ]
+    },
+    {
+      "name": "Tweakpane",
+      "requested_repository": "cocopon/tweakpane",
+      "repository": "cocopon/tweakpane",
+      "url": "https://github.com/cocopon/tweakpane",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "50a18c3dba67cb78431d7248dbe4d5a76336885a",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE.txt",
+        "README.md",
+        "package.json"
+      ]
+    },
+    {
+      "name": "EffectCraft",
+      "requested_repository": "storytold/effectcraft",
+      "repository": "storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "license": "Apache-2.0",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "abfcc7cae8fd67f0f3cbaec04b14806ced3eb0cd",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "README.md",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "cinetic",
+      "requested_repository": "Leonxlnx/cinetic",
+      "repository": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "07e41b240ad41e3831732b2257e491882b6c4ef3",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    {
+      "name": "motionmaxxing",
+      "requested_repository": "Tejashmakwana/motionmaxxing",
+      "repository": "Tejashmakwana/motionmaxxing",
+      "url": "https://github.com/Tejashmakwana/motionmaxxing",
+      "license": "Apache-2.0",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "NOTICE"
+      ]
+    },
+    {
+      "name": "Openverse",
+      "requested_repository": "WordPress/openverse",
+      "repository": "WordPress/openverse",
+      "url": "https://github.com/WordPress/openverse",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "a361cd4671a510b429604fa65b2713b305b85469",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "package.json",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "name": "librosa",
+      "requested_repository": "librosa/librosa",
+      "repository": "librosa/librosa",
+      "url": "https://github.com/librosa/librosa",
+      "license": "ISC",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "052e15f59e858bc32effb31323284a73314eb0c3",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE.md",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "name": "WhisperX",
+      "requested_repository": "m-bain/whisperX",
+      "repository": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "license": "BSD-2-Clause",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "46a4714dd56f39ff83c037dd63680abfcd287178",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "name": "Remotion Skills",
+      "requested_repository": "remotion-dev/skills",
+      "repository": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "license": null,
+      "archived": false,
+      "default_branch": "main",
+      "commit": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "README.md",
+        "package.json"
+      ]
+    },
+    {
+      "name": "FFmpeg",
+      "requested_repository": "FFmpeg/FFmpeg",
+      "repository": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "license": "NOASSERTION",
+      "archived": false,
+      "default_branch": "master",
+      "commit": "b53521f12b0998f4b376a444a8a9c607aaa50aec",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE.md",
+        "README.md"
+      ]
+    },
+    {
+      "name": "Remotion runtime (additional dependency)",
+      "requested_repository": "remotion-dev/remotion",
+      "repository": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion",
+      "license": "NOASSERTION",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "dbbe0def7cdfc38a012cd9389863c5fc32797733",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE.md",
+        "README.md",
+        "package.json"
+      ]
+    },
+    {
+      "name": "Chatterbox (candidate, not installed)",
+      "requested_repository": "resemble-ai/chatterbox",
+      "repository": "resemble-ai/chatterbox",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "master",
+      "commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "name": "MuseTalk (candidate, not installed)",
+      "requested_repository": "TMElyralab/MuseTalk",
+      "repository": "TMElyralab/MuseTalk",
+      "url": "https://github.com/TMElyralab/MuseTalk",
+      "license": "MIT",
+      "archived": false,
+      "default_branch": "main",
+      "commit": "69963839c0cdb66f63a6530c98a329dc3015138b",
+      "status": "metadata_verified",
+      "inspected_files": [
+        "LICENSE",
+        "README.md",
+        "requirements.txt",
+        "NOTICE"
+      ]
+    }
+  ]
+}
