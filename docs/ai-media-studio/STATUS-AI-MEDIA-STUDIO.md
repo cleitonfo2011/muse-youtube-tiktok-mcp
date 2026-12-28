@@ -1,7 +1,7 @@
 # STATUS — AI Media Studio
 
 Atualizado em 28/12/2026. Repositório confirmado: cleitonfo2011/muse-youtube-tiktok-mcp.
-Branch local: docs/ai-media-studio-audit. Base: 65e0f61490432f664e4ded9a67f0f9d6a95e8f10.
+Branch atual: feat/studio-first-experimental-video. Auditoria-base: f5dcdce.
 
 ## Executado com evidências nesta retomada
 - Conversa “Usar skills audiovisuais” localizada e lida; recuperadas autorizações e limitações.
@@ -12,8 +12,15 @@ Branch local: docs/ai-media-studio-audit. Base: 65e0f61490432f664e4ded9a67f0f9d6
 - Skill ECC Remotion consultada, sem nova instalação.
 - Relatório: AUDITORIA-RETOMADA-20261228.md; metadados: INVENTARIO-FONTES.json.
 
+## Incremento experimental autorizado e concluído
+- Renderer offline original em Python/Pillow + FFmpeg existentes, sem nova instalação.
+- Seis cenas parametrizadas em JSON; MP4 com narração local pt-BR e legendas entregue.
+- Vídeo: 31,29 s, 1080×1920, 24 fps, H.264/AAC; status draft, não publicável automaticamente.
+- 10 testes unitários, decodificação integral e hashes aprovados; seis quadros finais inspecionados.
+- Relatório: EXPERIMENTO-001-20261228.md; comandos e limitações: studio/README.md.
+
 ## Não realizado
-- Nenhum motor audiovisual implementado, instalado ou declarado operacional.
+- Motor completo de produção/distribuição ainda não implementado ou homologado.
 - Nenhuma auditoria exaustiva de segurança ou dependências resolvidas.
 - Nenhum clone, chamada de IA, publicação, hook ou automação ativados.
 - Nenhuma alteração de app, banco, pagamentos ou infraestrutura de produção.
@@ -27,5 +34,5 @@ Branch local: docs/ai-media-studio-audit. Base: 65e0f61490432f664e4ded9a67f0f9d6
 - Automação anterior reportou 404; não há execução autônoma confirmada.
 
 ## Próximo passo
-Concluir revisão focalizada do núcleo Remotion/FFmpeg e preparar incremento mínimo de vídeo
-local, sujeito à autorização de implementação/instalação. Não iniciar outro SaaS nem infraestrutura.
+Titular revisar o vídeo experimental e indicar ajustes de ritmo, visual, roteiro e voz genérica.
+Manter produção local; não iniciar outro SaaS, infraestrutura ou distribuição automática.

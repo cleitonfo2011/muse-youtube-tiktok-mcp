@@ -1,0 +1,25 @@
+# Local/private material and generated media never belong in this public repository.
+.env
+.env.*
+!.env.example
+.private/
+credentials/
+recordings/
+models/
+renders/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.safetensors
+*.ckpt
+*.onnx
+*.pem
+*.key
+client_secret*.json
+token*.json

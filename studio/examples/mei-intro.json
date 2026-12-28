@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "mei-intro-experimental-001",
+  "status": "draft",
+  "brand": {
+    "name": "MEI Sem Erros",
+    "tagline": "Confiança para crescer.",
+    "url": "app.meisemerros.com.br",
+    "navy": "#082B48",
+    "green": "#158343"
+  },
+  "video": {"width": 1080, "height": 1920, "fps": 24, "minimum_scene_seconds": 5},
+  "scenes": [
+    {
+      "kind": "question",
+      "eyebrow": "CLAREZA PARA EMPREENDER",
+      "title": "Quanto sobra\nno seu negócio?",
+      "description": "Organização começa com uma visão clara dos seus números.",
+      "narration": "Você sabe quanto sobra no seu negócio?"
+    },
+    {
+      "kind": "register",
+      "eyebrow": "REGISTRE",
+      "title": "Registre o que entra\ne o que sai.",
+      "description": "Receitas e despesas em um só lugar.",
+      "narration": "Registre receitas e despesas em um só lugar."
+    },
+    {
+      "kind": "overview",
+      "eyebrow": "ACOMPANHE",
+      "title": "Transforme registros\nem clareza.",
+      "description": "Uma rotina simples para acompanhar o seu negócio.",
+      "narration": "Acompanhe suas finanças e a evolução do seu faturamento."
+    },
+    {
+      "kind": "example",
+      "eyebrow": "UM EXEMPLO FICTÍCIO",
+      "title": "Um exemplo.\nTudo mais claro.",
+      "description": "O saldo é a diferença entre entradas e saídas deste exemplo.",
+      "narration": "Entrou mil. Saiu seiscentos. Saldo deste exemplo: quatrocentos reais.",
+      "receipts_cents": 100000,
+      "expenses_cents": 60000
+    },
+    {
+      "kind": "routine",
+      "eyebrow": "ORGANIZE SUA ROTINA",
+      "title": "Sua rotina,\nmais organizada.",
+      "description": "Registre. Acompanhe. Decida com mais clareza.",
+      "narration": "Comece pelos registros do dia e acompanhe os números do seu negócio."
+    },
+    {
+      "kind": "cta",
+      "eyebrow": "CONHEÇA O APLICATIVO",
+      "title": "MEI Sem Erros.\nConfiança para crescer.",
+      "description": "Conheça as funcionalidades e condições vigentes no aplicativo.",
+      "narration": "Conheça o MEI Sem Erros. Confiança para crescer."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Existing local version used for this experiment; no package installed by this task.
+Pillow==12.3.0
